@@ -18,8 +18,8 @@ CODON_MAP = {
 }
 strands = {"forward":"AGCTATGAAAGCATTTGGGTAGGTC","reverse_complement":"GACCTACCCAAATGCTTTCATAGCT"}
 def orf_finder(strands):
+    result = []
     for strand_name in ["forward","reverse_complement"]:
-        result = []
         rna = strands[strand_name].replace("T", "U")
         for frame in range(3):
             protein = ""
@@ -34,6 +34,7 @@ def orf_finder(strands):
                         start_pos = i
                 elif amino == "STOP":
                     result.append({"sequence" : protein, "strand" : strand_name, "start_pos" : start_pos})
+                    protein = ""
                 else:
                     protein = protein + amino    
                 i = i + 3
