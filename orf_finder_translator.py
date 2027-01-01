@@ -16,7 +16,7 @@ CODON_MAP = {
     'GAU': 'D', 'GAC': 'D', 'GAA': 'E', 'GAG': 'E',
     'GGU': 'G', 'GGC': 'G', 'GGA': 'G', 'GGG': 'G',
 }
-strands = {"forward":"AGCTATGAAAGCATTTGGGTAGGTC","reverse_complement":"GACCTACCCAAATGCTTTCATAGCT"}
+
 def orf_finder(strands):
     result = []
     for strand_name in ["forward","reverse_complement"]:
@@ -39,5 +39,3 @@ def orf_finder(strands):
                     protein = protein + amino    
                 i = i + 3
     return result
-
-print(orf_finder(strands))
