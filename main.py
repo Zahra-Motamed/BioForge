@@ -23,8 +23,5 @@ else:
     filter_protein=filter_proteins(weight)
     report=report_generator(filter_protein)
     
-    if not report:
-        print("No valid proteins found.")
-    else:
-        print(report)
+    print(report)
         
