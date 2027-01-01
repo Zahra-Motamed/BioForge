@@ -26,7 +26,7 @@ def calculate_protein_weights(proteins):
         new_protein = protein.copy()
 
         new_protein["length"] = length
-        new_protein["mw"] = round(molecular_weight, 3)
+        new_protein["mw"] = molecular_weight
 
         weighted_proteins.append(new_protein)
 
