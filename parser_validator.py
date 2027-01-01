@@ -1,4 +1,5 @@
-def parser_validator(fasta):
+def parser_validator(fastas):
+    fasta=fastas.strip().split("\n")
     dna={}
     fasta_str=""   
     if not fasta or not fasta[0].startswith(">") or len(fasta[0].rstrip())<=1:
